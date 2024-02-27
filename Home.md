@@ -1,5 +1,5 @@
 Welcome to the entra-site-permission-manager wiki!
 
-[[Install Guide|./install-guide/index]]
+[[Install Guide|./install-guide]]
 
-[[User Guide|./user-guide]]
+[[User Guide|user-guide/home]]
