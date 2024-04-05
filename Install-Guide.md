@@ -1,17 +1,17 @@
-## Download Solutions
+# Download Solutions
 
 Download the SPFx package file and Power Automate solutions from the [latest release](https://github.com/spsprinkles/entra-site-permission-manager/releases).
 
 [![Releases](./images/releases.png)](./images/releases.png)
 
-### Install SPFx Package
+## Install SPFx Package
 
 Add the SPFx package to you site collection or tenant app catalog. Deploy the SPFx package and make it available to all immediately.
 
 _Note - If you choose not to make it available, then you must add the app manually to the site._
 _[Reference from Microsoft](https://learn.microsoft.com/en-us/sharepoint/dev/spfx/tenant-scoped-deployment)_
 
-### Create Page
+## Create Page
 
 Create a site page and add the solution to it.
 
@@ -25,9 +25,9 @@ After installation, the security dialog will be displayed. Review the access for
 
 [![Security Configuration](./images/security_config.png)](./images/security_config.png)
 
-## App Registration
+# App Registration
 
-### Create App Registration
+## Create App Registration
 
 Access Entra to add a new application registration.
 
@@ -41,7 +41,7 @@ Fill out the form.
 
 [![New App Form](./images/new_app_form.png)](./images/new_app_form.png)
 
-### Apply API Permission
+## Apply API Permission
 
 Next, click on the **API permissions** from the sub-menu and then **Add a permission**.
 
@@ -67,7 +67,7 @@ Click on **Certificates & secrets** and add a new client secret. Note the value 
 
 [![Client Secret](./images/client_secret.png)](./images/client_secret.png)
 
-## Import Power Automate
+# Import Power Automate
 
 Download the Power Automate package file from the [latest release](https://github.com/spsprinkles/entra-site-permission-manager/releases).
 
@@ -89,7 +89,7 @@ The tenant id and client id/secret values will come from the app registration we
 
 [![Update Variables](./images/update_variables.png)](./images/update_variables.png)
 
-### Set Flow ID
+## Set Flow ID
 
 From Power Automate, note the flow id from the url.
 
