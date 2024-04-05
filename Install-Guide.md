@@ -63,6 +63,8 @@ You **must** grant consent for the permission to be applied.
 
 [![Grant Consent](./images/grant_consent.png)](./images/grant_consent.png)
 
+## Create Client Secret
+
 Click on **Certificates & secrets** and add a new client secret. Note the value for later.
 
 [![Client Secret](./images/client_secret.png)](./images/client_secret.png)
