@@ -1,9 +1,10 @@
 ## Download Solutions
 
 Download the SPFx package file and Power Automate solutions from the [latest release](https://github.com/spsprinkles/entra-site-permission-manager/releases).
-![Releases](./images/releases.png)
 
-## Install SPFx Package
+[![Releases](./images/releases.png)](./images/releases.png)
+
+### Install SPFx Package
 
 Add the SPFx package to you site collection or tenant app catalog. Deploy the SPFx package and make it available to all immediately.
 
@@ -12,65 +13,71 @@ _[Reference from Microsoft](https://learn.microsoft.com/en-us/sharepoint/dev/spf
 
 ### Create Page
 
-![Add To Page](./images/add_to_page.png)
-
 Create a site page and add the solution to it.
 
-![Create List](./images/install.png)
+[![Add To Page](./images/add_to_page.png)](./images/add_to_page.png)
 
 When adding the solution for the first time, it will ask you to install the required list. Click on the install button.
 
-![Security Configuration](./images/security_config.png)
+[![Create List](./images/install.png)](./images/install.png)
 
-After installation, the security dialog will be displayed. Review the access for the owners/members/visitors groups and click on "Configure" to apply them. Once the page refreshes, click the "Publish" button to make it available to others.
+After installation, the security dialog will be displayed. Review the access for the owners/members/visitors groups and click on **Configure** to apply them. Once the page refreshes, click the **Publish** button to make it available to others.
+
+[![Security Configuration](./images/security_config.png)](./images/security_config.png)
 
 ## App Registration
 
-![App Registration](./images/app_registration.png)
+### Create App Registration
 
 Access Entra to add a new application registration.
 
-![New App Registration](./images/new_app.png)
+[![App Registration](./images/app_registration.png)](./images/app_registration.png)
 
 Select the option to add a new application.
 
-![New App Form](./images/new_app_form.png)
+[![New App Registration](./images/new_app.png)](./images/new_app.png)
 
 Fill out the form.
 
-![App Information](./images/app_information.png)
+[![New App Form](./images/new_app_form.png)](./images/new_app_form.png)
 
-Note the Application (client) ID and Directory (tenant) ID for the flow configuration we will edit later on in the installation. Next, click on the "API permissions" from the sub-menu and then "Add a permission".
+### Apply API Permission
 
-![Add Permission](./images/add_permission.png)
+Next, click on the **API permissions** from the sub-menu and then **Add a permission**.
 
-Select "Microsoft Graph" and then "Application permissions".
+_Note the Application (client) ID and Directory (tenant) ID for the flow configuration we will edit later on in the installation._
 
-![Select API](./images/select_api.png)
+[![App Information](./images/app_information.png)](./images/app_information.png)
 
-From the search textbox, type in "Sites" and select the "Sites.FullControl.All" permission. The "Sites.Manage.All" and below will not work. This will require "FullControl" to apply the site permission.
+Select **Microsoft Graph** and then **Application permissions**.
 
-![Grant Consent](./images/grant_consent.png)
+[![Add Permission](./images/add_permission.png)](./images/add_permission.png)
+
+From the search textbox, type in **Sites** and select the **Sites.FullControl.All** permission.
+
+_The **Sites.Manage.All** and below will not work. This will require **FullControl** to apply the site permission._
+
+[![Select API](./images/select_api.png)](./images/select_api.png)
 
 You **must** grant consent for the permission to be applied.
 
-![Client Secret](./images/client_secret.png)
+[![Grant Consent](./images/grant_consent.png)](./images/grant_consent.png)
 
-Click on "Certificates & secrets" and add a new client secret. Note the value for later.
+Click on **Certificates & secrets** and add a new client secret. Note the value for later.
+
+[![Client Secret](./images/client_secret.png)](./images/client_secret.png)
 
 ## Import Power Automate
 
 Download the Power Automate package file from the [latest release](https://github.com/spsprinkles/entra-site-permission-manager/releases).
 
-![Import Flow](./images/import_flow.png)
-
 Access the power automate dashboard and import the solution.
 
-![Import Package](./images/import_package.png)
+[![Import Flow](./images/import_flow.png)](./images/import_flow.png)
 
-When importing the solution you will be required to select "New" to create a new instance of the flow. Select the appropriate user or service account to use for the connection to SharePoint and Outlook.
+When importing the solution you will be required to select **New** to create a new instance of the flow. Select the appropriate user or service account to use for the connection to SharePoint and Outlook.
 
-![Update Variables](./images/update_variables.png)
+[![Import Package](./images/import_package.png)](./images/import_package.png)
 
 Once it imports, edit the flow and update the variables at the top to match your environment. The variables to update are:
 
@@ -80,12 +87,14 @@ Once it imports, edit the flow and update the variables at the top to match your
 
 The tenant id and client id/secret values will come from the app registration we did previously. Save and publish the flow.
 
-### Set Flow ID
+[![Update Variables](./images/update_variables.png)](./images/update_variables.png)
 
-![Flow ID](./images/flow_id.png)
+### Set Flow ID
 
 From Power Automate, note the flow id from the url.
 
-![SPFx Properties](./images/spfx_props.png)
+[![Flow ID](./images/flow_id.png)](./images/flow_id.png)
 
-Go back to SharePoint and edit the SPFx webpart. We will need to set the "Flow ID" property now that it has been created.
+Go back to SharePoint and edit the SPFx webpart. We will need to set the **Flow ID** property now that it has been created.
+
+[![SPFx Properties](./images/spfx_props.png)](./images/spfx_props.png)
