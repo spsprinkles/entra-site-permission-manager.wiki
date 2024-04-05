@@ -2,7 +2,7 @@
 
 ## Download Solutions
 
-<img src="./images/releases.png" style="display: block; margin-left: auto; margin-right: auto; width: 50%;" />
+![Releases](./images/releases.png | width=250)
 
 Download the SPFx package file and Power Automate solutions from the [latest release](https://github.com/spsprinkles/entra-site-permission-manager/releases).
 
