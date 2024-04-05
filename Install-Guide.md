@@ -1,8 +1,10 @@
 # Installation Guide
 
+<svg>
 <foreignObject><style>
     img { display: block; margin-left: auto; margin-right: auto; width: 50%; }
 </style></foreignObject>
+</svg>
 
 ## Download Solutions
 
