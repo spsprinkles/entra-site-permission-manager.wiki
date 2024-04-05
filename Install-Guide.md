@@ -1,10 +1,7 @@
-# Installation Guide
-
 ## Download Solutions
 
-![Releases](./images/releases.png | width=250)
-
 Download the SPFx package file and Power Automate solutions from the [latest release](https://github.com/spsprinkles/entra-site-permission-manager/releases).
+![Releases](./images/releases.png)
 
 ## Install SPFx Package
 
