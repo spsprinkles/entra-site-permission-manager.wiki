@@ -1,5 +1,9 @@
 # Installation Guide
 
+<style>
+    img { display: block; margin-left: auto; margin-right: auto; width: 50%; }
+</style>
+
 ## Download Solutions
 
 ![Releases](./images/releases.png)
