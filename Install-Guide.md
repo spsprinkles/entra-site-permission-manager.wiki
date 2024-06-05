@@ -6,7 +6,7 @@ Download the SPFx package file and Power Automate solutions from the [latest rel
 
 ## Install SPFx Package
 
-Add the SPFx package to you site collection or tenant app catalog. Deploy the SPFx package and make it available to all immediately.
+Add the SPFx package to the site collection or tenant app catalog. Deploy the SPFx package and make it available to all immediately.
 
 _Note - If you choose not to make it available, then you must add the app manually to the site._
 _[Reference from Microsoft](https://learn.microsoft.com/en-us/sharepoint/dev/spfx/tenant-scoped-deployment)_
